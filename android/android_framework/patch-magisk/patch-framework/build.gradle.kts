@@ -12,7 +12,7 @@ dependencies {
     implementation(project(":android_framework:base"))
     implementation(project(":android_framework:services"))
     compileOnly(project(":android_framework:hidden-api"))
-
+    implementation(project(":android_framework:dex-maker"))
 }
 
 java {
