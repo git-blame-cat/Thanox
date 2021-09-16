@@ -1,5 +1,8 @@
 package github.tornaco.android.thanos.sdk.demo;
 
+import android.content.Intent;
+import android.widget.Switch;
+
 import androidx.annotation.NonNull;
 
 import java.util.ArrayList;
@@ -16,6 +19,12 @@ public class DemoActivity extends CommonAppListFilterActivity {
     @Override
     protected Theme getAppTheme() {
         return Theme.LightPink;
+    }
+
+    @Override
+    protected void onSwitchBarCheckChanged(Switch switchBar, boolean isChecked) {
+        super.onSwitchBarCheckChanged(switchBar, isChecked);
+        startActivity(new Intent(this, DemoWithSwitchActivity.class));
     }
 
     @NonNull
