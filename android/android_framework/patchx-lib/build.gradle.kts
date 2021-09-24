@@ -2,7 +2,6 @@ import tornaco.project.android.thanox.Libs
 
 plugins {
     id("java")
-    id("kotlin")
 }
 
 dependencies {
