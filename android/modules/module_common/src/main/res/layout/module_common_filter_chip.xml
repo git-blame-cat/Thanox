@@ -9,4 +9,10 @@
     android:layout_marginStart="@dimen/common_view_margin_default"
     android:textColor="?android:textColorPrimary"
     app:chipBackgroundColor="?colorPrimaryContainer"
-    tools:text="@string/chip_title_app_only_cloned_app" />
+    app:chipEndPadding="@dimen/common_view_margin_middle"
+    app:chipIcon="@drawable/module_common_ic_outline_filter_alt_24"
+    app:chipIconSize="18dp"
+    app:chipStartPadding="@dimen/common_view_margin_default"
+    app:layout_anchorGravity="center"
+    app:textStartPadding="@dimen/common_view_margin_mini"
+    tools:text="@string/chip_title_app_only_enable" />
