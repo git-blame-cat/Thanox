@@ -23,6 +23,6 @@ class ReceiverListActivity : ComponentListActivity() {
         val factory = AndroidViewModelFactory
             .getInstance(activity.application)
         return ViewModelProviders.of(activity, factory)
-            .get<ReceiverListViewModel>(ReceiverListViewModel::class.java)
+            .get(ReceiverListViewModel::class.java)
     }
 }
