@@ -19,8 +19,11 @@ package github.tornaco.android.thanos.module.compose.common.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.unit.sp
 
 object TypographyDefaults {
     @Composable
-    fun appBarTitleTextStyle() = MaterialTheme.typography.titleMedium
+    fun appBarTitleTextStyle() = MaterialTheme.typography.titleMedium.copy(
+        fontSize = 18.sp
+    )
 }
