@@ -20,7 +20,7 @@ package github.tornaco.thanos.android.module.profile
 val defaultTemplate = """
     [
         {
-            "name": ",
+            "name": "",
             "description": "",
             "priority": 1,
             "condition": "",
