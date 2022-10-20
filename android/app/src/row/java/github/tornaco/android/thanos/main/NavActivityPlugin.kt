@@ -29,6 +29,4 @@ object NavActivityPlugin {
             true
         } else false
     }
-
-    fun showPrivacyAgreement(activity: NavActivity): Boolean = false
 }
